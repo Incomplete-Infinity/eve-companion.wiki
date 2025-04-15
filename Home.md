@@ -37,17 +37,3 @@ Welcome to the official Wiki for the **EVE Companion App**, a modular and extens
 | `img/`           | Logos, design inspiration |
 
 ---
-
-## 📚 Next Steps
-
-> Start exploring detailed topics below:
-
-- 📦 [Tech Stack](./Tech-Stack)  
-- 🔌 [ESI Integration](./ESI-Integration)  
-- 🧠 [Class Architecture](./Class-Architecture)  
-- 🛠 [Electron Setup](./Electron-Setup)  
-- 🌐 [UI Styling](./UI-Styling)  
-- 🧪 [Build & Scripts](./Build-&-Scripts)
-
----
-
