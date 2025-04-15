@@ -1,6 +1,10 @@
-## 📌 Summary
+## 📚 Next Steps
 
-- Background workers make the app feel fast and responsive
-- Work is divided across logical domains (market, API, fleet, scan)
-- The command system will unify control and communication across modules
-- The event bus will act as an invisible glue between core services
+Start exploring detailed topics below:
+
+- 📦 [Tech Stack](https://github.com/Incomplete-Infinity/eve-companion/wiki/Tech-Stack)
+- 🔌 [ESI Integration](https://github.com/Incomplete-Infinity/eve-companion/wiki/ESI-Integration)
+- 🧠 [Class Architecture](https://github.com/Incomplete-Infinity/eve-companion/wiki/Class-Architecture)
+- 🛠 [Electron Setup](https://github.com/Incomplete-Infinity/eve-companion/wiki/Electron-Setup)
+- 🌐 [UI Styling](https://github.com/Incomplete-Infinity/eve-companion/wiki/UI-Styling)
+- 🧪 [Build & Scripts](https://github.com/Incomplete-Infinity/eve-companion/wiki/Build-&-Scripts)
